@@ -41,7 +41,7 @@ a_{11}=1, a_{12}=2, a_{13}=3, a_{21}=4, a_{22}=5, a_{23}=6;
 \overleftarrow{a_{1}}=\begin{bmatrix}1 & 2 & 3
 \end{bmatrix}, \overleftarrow{a_{2}}=\begin{bmatrix}4 & 5 & 6
 \end{bmatrix};
-\overrightarrow{a_{1}}=\begin{bmatrix}1 \\4 \end{bmatrix},\overrightarrow{a_{2}}=\begin{bmatrix}2 \\5 \end{bmatrix},\overrightarrow{a_{3}}=\begin{bmatrix}3 \\6 \end{bmatrix}.
+\overrightarrow{a_{1}}=\begin{bmatrix}1 \\ 4 \end{bmatrix},\overrightarrow{a_{2}}=\begin{bmatrix}2 \\ 5 \end{bmatrix},\overrightarrow{a_{3}}=\begin{bmatrix}3 \\ 6 \end{bmatrix}.
 $$
 
 ```octave
@@ -64,7 +64,7 @@ A(2,:)
 - Стовпці:
 
 $$
-\overrightarrow{a_{1}}=\begin{bmatrix}1 \\4 \end{bmatrix},\overrightarrow{a_{2}}=\begin{bmatrix}2 \\5 \end{bmatrix},\overrightarrow{a_{3}}=\begin{bmatrix}3 \\6 \end{bmatrix}.
+\overrightarrow{a_{1}}=\begin{bmatrix}1 \\ 4 \end{bmatrix},\overrightarrow{a_{2}}=\begin{bmatrix}2 \\ 5 \end{bmatrix},\overrightarrow{a_{3}}=\begin{bmatrix}3 \\ 6 \end{bmatrix}.
 $$
 
 ```octave
@@ -320,8 +320,8 @@ AB=\begin{bmatrix}1 & 2 & 3\\
 \end{bmatrix} \begin{bmatrix}3 & 4 & 5\\
 6 & 0 & -2\\
 7 & 1 & 8
-\end{bmatrix}=\begin{bmatrix}1*3+2*6+3*7 & 1*4+2*0+3*1 & 1*5+2*(-2)+3*8\\
-1*3+0*6+(-1)*7 & 1*4+0*0+(-1)*1 & 1*5+0*(-2)+(-1)*8
+\end{bmatrix}=\begin{bmatrix}1 * 3+2 * 6+3 * 7 & 1 * 4+2 * 0+3 * 1 & 1 * 5+2 * (-2)+3 * 8\\
+1 * 3+0 * 6+(-1) *7 & 1 * 4+0 * 0+(-1) * 1 & 1 * 5+0 * (-2)+(-1) * 8
 \end{bmatrix}=\begin{bmatrix}36 & 7 & 25\\
 -4 & 3 & -3
 \end{bmatrix}
