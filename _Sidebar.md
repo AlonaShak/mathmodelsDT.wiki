@@ -1,3 +1,3 @@
-[До лабораторних робіт](Home.md)
+[До лабораторних робіт](https://github.com/AlonaShak/mathmodelsDT/wiki)
 
-- [Лабораторна робота 1](lab1.md)
+- [Лабораторна робота 1](https://github.com/AlonaShak/mathmodelsDT/wiki/lab1)
