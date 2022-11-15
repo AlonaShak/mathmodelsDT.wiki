@@ -5,3 +5,5 @@
 Лаб 2. [Лінійна регресія з однією змінною](https://github.com/AlonaShak/mathmodelsDT/wiki/lab2)
 
 Лаб 3. [Логістична регресія](https://github.com/AlonaShak/mathmodelsDT/wiki/lab3)
+
+Лаб 4. [Багатокласова класифікація](https://github.com/AlonaShak/mathmodelsDT/wiki/lab4)
