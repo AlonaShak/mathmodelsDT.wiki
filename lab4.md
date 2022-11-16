@@ -181,7 +181,7 @@ $$
 \sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_1\\
 :\\
 \sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_n
-\end{bmatrix}= \frac{1}{m} \sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_j=\frac{1}{m} (h_\theta(x^{(i)})-y).
+\end{bmatrix}= \frac{1}{m} \sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_j= \frac{1}{m} (h_\theta(x^{(i)})-y).
 $$ 
 
 де
