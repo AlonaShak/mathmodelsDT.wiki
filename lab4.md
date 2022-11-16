@@ -177,12 +177,12 @@ $$
 \frac{\partial J}{\partial \theta_1}\\
 :\\
  \frac{\partial J}{\partial \theta_n}\\
-\end{bmatrix}=\begin{bmatrix}\sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_0\\
+\end{bmatrix}=\begin{bmatrix} \sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_0\\
 \sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_1\\
 :\\
 \sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_n
-\end{bmatrix}=\frac{1}{m}\sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_j=\frac{1}{m} (h_\theta(x^{(i)})-y).
-$$
+\end{bmatrix}= \frac{1}{m} \sum_{i=1}^{m} (h_\theta(x^{(i)})-y^{(i)})x^{(i)}_j=\frac{1}{m} (h_\theta(x^{(i)})-y).
+$$ 
 
 де
 
