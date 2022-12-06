@@ -7,3 +7,5 @@
 Лаб 3. [Логістична регресія](https://github.com/AlonaShak/mathmodelsDT/wiki/lab3)
 
 Лаб 4. [Багатокласова класифікація](https://github.com/AlonaShak/mathmodelsDT/wiki/lab4)
+
+Лаб 5. [Навчання нейронної мережі](https://github.com/AlonaShak/mathmodelsDT/wiki/lab5)
