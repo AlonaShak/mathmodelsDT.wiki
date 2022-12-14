@@ -355,7 +355,7 @@ $$
 ```octave
 % Довільно ініціалізуйте вагові коефіцієнти малими значеннями
 epsilon_init = 0.12;
-W = rand(L_out, 1 + L_in) * 2 * epsilon_init − epsilon_init;
+W = rand(L_out, 1 + L_in) * 2 * epsilon_init - epsilon_init;
 ```
 
 ### 6.3.  Алгоритм зворотного поширення помилки
